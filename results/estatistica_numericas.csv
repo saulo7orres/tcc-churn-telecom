@@ -1,0 +1,4 @@
+Variavel,Validos,Ausentes,Media,Desvio_Padrao,Mediana,IQR,Minimo,Maximo,Outliers_IQR,Outliers_ZScore_3,Shapiro_W,Shapiro_p_valor
+tenure,7043,0,32.37,24.56,29.0,46.0,0.0,72.0,0,0,0.9026,8.918541914030057e-49
+MonthlyCharges,7043,0,64.76,30.09,70.35,54.35,18.25,118.75,0,0,0.9211,2.6761124200714535e-45
+TotalCharges,7032,11,2283.3,2266.77,1397.47,3393.29,18.8,8684.8,0,0,0.8622,9.240450871173025e-55

@@ -1,0 +1,4 @@
+Modelo,AUC_ROC_CV,Acuracia,Precisao,Recall_Sensibilidade,Especificidade,F1_Score,AUC_ROC_Teste,Log_Loss,VP,VN,FP,FN,Tempo_Treino_s,Tempo_Inferencia_s,Hiperparametros
+Regressao Logistica,0.8463,0.8055,0.6572,0.5588,0.8947,0.604,0.8411,0.4215,209,926,109,165,8.649,0.0311,{'clf__C': 10.0}
+Arvore de Decisao,0.8288,0.7984,0.6347,0.5668,0.8821,0.5989,0.8282,0.4781,212,913,122,162,23.985,0.0297,"{'clf__max_depth': 5, 'clf__min_samples_leaf': 10, 'clf__min_samples_split': 10}"
+Random Forest,0.8476,0.802,0.669,0.5027,0.9101,0.574,0.8444,0.4167,188,942,93,186,70.073,0.195,"{'clf__n_estimators': 300, 'clf__min_samples_split': 10, 'clf__min_samples_leaf': 10, 'clf__max_depth': 12}"
