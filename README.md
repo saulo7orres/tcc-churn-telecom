@@ -4,6 +4,8 @@ Trabalho de Conclusão de Curso do MBA em Ciência de Dados e Inteligência Arti
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/saulo7orres/tcc-churn-telecom/blob/main/notebooks/tcc_churn_experimento.ipynb)
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://tcc-churn-telecom.streamlit.app/)
+
 ## Objetivo
 Comparar três modelos supervisionados de classificação (Regressão Logística como *baseline* linear, Árvore de Decisão e Random Forest) na previsão de *customer churn* em telecomunicações, avaliando desempenho em classes desbalanceadas, interpretabilidade nativa, tempo computacional e impacto qualitativo de negócio (falsos negativos vs. falsos positivos).
 
