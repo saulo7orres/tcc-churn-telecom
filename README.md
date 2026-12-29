@@ -24,7 +24,7 @@ O projeto opera integralmente em nuvem: **GitHub** (versionamento de dados, cód
 - `models/`: pipelines e modelos treinados serializados em `.pkl` (`pickle`, Scikit-Learn 1.6.1 e NumPy 2.x).
 - `results/`: tabelas de estatísticas, correlação, métricas e importância de atributos em `.csv`.
 - `figures/`: gráficos em alta resolução (300 dpi).
-- `docs/`: artigo final em PDF (`tcc_documentacao_saulo_torres.pdf`).
+- `docs/`: artigo final em PDF (`Artigo_TCC_Churn_Telecom_Saulo_Torres.pdf`).
 - `app.py`: aplicação web em Streamlit.
 - `requirements.txt`: dependências fixadas (`scikit-learn==1.6.1` e `numpy>=2.0,<3.0`) para compatibilidade dos arquivos `.pkl`.
 
